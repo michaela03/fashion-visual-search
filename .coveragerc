@@ -1,0 +1,7 @@
+[run]
+source = fashion_search
+branch = True
+
+[report]
+show_missing = True
+skip_empty = True

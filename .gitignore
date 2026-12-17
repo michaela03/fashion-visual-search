@@ -1,0 +1,25 @@
+# Dataset files (keep directory tracked via .gitkeep)
+DATA/*
+!DATA/.gitkeep
+
+# Model checkpoints & weights
+*.pt
+*.pth
+*.ckpt
+
+# Virtual environments
+.venv/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Testing, linting & coverage
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store

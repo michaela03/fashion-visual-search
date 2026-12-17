@@ -1,0 +1,38 @@
+[project]
+name = "fashion-visual-search"
+version = "0.1.0"
+description = "Visual search for similar clothing using Contrastive Learning (Street-to-Shop)"
+readme = "README.md"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+exclude = [".venv", "DATA"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+
+[tool.pyrefly]
+python-version = "3.12"
+project-includes = [
+    "fashion_search/**/*.py",
+    "tests/**/*.py",
+    "run.py",
+    "app.py",
+]
+project-excludes = [
+    "**/.venv/**",
+    "**/__pycache__/**",
+    "DATA/**",
+]
+search-path = ["."]
